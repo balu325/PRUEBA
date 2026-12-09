@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wireframe - 3 Segmentos</title>
+  <!-- Tipografía Inter desde Google Fonts -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <!-- Enlace al CSS externo -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ================= SEGMENTO 1: HERO & NAVBAR ================= -->
+  <header class="segmento-1">
+    <div class="container">
+      <!-- Barra de navegación superior -->
+      <nav class="navbar">
+        <a href="#" class="logo">LOGO</a>
+        <ul class="nav-links">
+          <li><a href="#">Enlace 1</a></li>
+          <li><a href="#">Enlace 2</a></li>
+          <li><a href="#">Enlace 3</a></li>
+          <li><a href="#">Enlace 4</a></li>
+        </ul>
+      </nav>
+
+      <!-- Contenido Hero (2 columnas) -->
+      <div class="hero-grid">
+        <div class="hero-content">
+          <h1>Título Principal del Proyecto</h1>
+          <p>Este es un texto descriptivo que acompaña al título principal en la sección Hero, explicando brevemente la propuesta de valor.</p>
+          <a href="#caracteristicas" class="btn btn-primary">Botón CTA</a>
+        </div>
+        <div class="hero-media">
+          <div class="wireframe-box img-hero">
+            <span>[ Contenedor de Imagen ]</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= SEGMENTO 2: CARACTERÍSTICAS ================= -->
+    <section id="caracteristicas" class="segmento-2">
+      <div class="container">
+        <div class="features-grid">
+          
+          <!-- Columna 1 -->
+          <article class="card">
+            <div class="wireframe-box img-card">
+              <span>[ Imagen 1 ]</span>
+            </div>
+            <div class="card-body">
+              <p>Breve descripción de la primera característica o servicio destacado en esta columna.</p>
+              <a href="#" class="btn btn-secondary">Ver más</a>
+            </div>
+          </article>
+
+          <!-- Columna 2 -->
+          <article class="card">
+            <div class="wireframe-box img-card">
+              <span>[ Imagen 2 ]</span>
+            </div>
+            <div class="card-body">
+              <p>Breve descripción de la segunda característica o servicio destacado en esta columna.</p>
+              <a href="#" class="btn btn-secondary">Ver más</a>
+            </div>
+          </article>
+
+          <!-- Columna 3 -->
+          <article class="card">
+            <div class="wireframe-box img-card">
+              <span>[ Imagen 3 ]</span>
+            </div>
+            <div class="card-body">
+              <p>Breve descripción de la tercera característica o servicio destacado en esta columna.</p>
+              <a href="#" class="btn btn-secondary">Ver más</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= SEGMENTO 3: CONTACTO Y FOOTER ================= -->
+  <footer class="segmento-3">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <!-- Columna Izquierda: Formulario -->
+        <div class="contact-form-wrapper">
+          <h2>Contacto</h2>
+          <form action="#" method="POST" class="contact-form">
+            <div class="form-group">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar</button>
+          </form>
+        </div>
+
+        <!-- Columna Derecha: Mapa + Redes Sociales -->
+        <div class="contact-info-wrapper">
+          <div class="wireframe-box map-placeholder">
+            <span>[ Espacio para Mapa ]</span>
+          </div>
+          <div class="social-links">
+            <a href="#" aria-label="Red Social 1">Facebook</a>
+            <a href="#" aria-label="Red Social 2">Instagram</a>
+            <a href="#" aria-label="Red Social 3">LinkedIn</a>
+            <a href="#" aria-label="Red Social 4">X / Twitter</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
